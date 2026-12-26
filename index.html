@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://player.vimeo.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <!-- share:start -->
+  <title>Alaa Almufatesh | Videographer and video editor in Jordan</title>
+  <meta name="description" content="Alaa films and edits commercials, venue tours, weddings and short vertical videos for businesses and people in Jordan.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Alaa Almufatesh">
+  <meta property="og:description" content="Videographer and video editor in Jordan">
+  <!-- share:end -->
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#work" data-ui="skip"></a>
+
+  <header class="top">
+    <nav id="nav"></nav>
+    <button type="button" class="quiet" id="language"></button>
+  </header>
+
+  <main>
+    <section class="opening">
+      <div class="intro">
+        <h1 id="name"></h1>
+        <p id="role"></p>
+      </div>
+
+      <div id="editor" hidden>
+        <div class="stage" id="stage">
+          <div class="frame" id="frame">
+            <video id="reel" muted playsinline preload="metadata" tabindex="-1" aria-hidden="true"></video>
+          </div>
+          <div class="now" id="now">
+            <h2 id="now-title"></h2>
+            <p id="now-text"></p>
+            <div class="controls">
+              <button type="button" class="solid" id="now-watch"></button>
+              <button type="button" class="outline" id="now-toggle"></button>
+              <span class="time" id="now-time" dir="ltr"></span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline" id="timeline" dir="ltr" role="group">
+          <div class="track" id="track"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" tabindex="-1">
+      <div class="section-head">
+        <h2 id="work-heading"></h2>
+        <div class="filters" id="filters" role="group"></div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="message" id="work-message" role="status" hidden></p>
+    </section>
+
+    <section id="about" class="split">
+      <h2 id="about-heading"></h2>
+      <p class="large" id="about-body"></p>
+    </section>
+
+    <section id="services" class="split">
+      <h2 id="services-heading"></h2>
+      <dl id="services-list"></dl>
+    </section>
+
+    <section id="contact">
+      <div class="split">
+        <h2 id="contact-heading"></h2>
+        <div>
+          <p class="large" id="contact-text"></p>
+          <ul id="contact-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="player" aria-labelledby="player-title">
+    <div class="player-screen" id="player-screen"></div>
+    <div class="player-info">
+      <div>
+        <h2 id="player-title"></h2>
+        <p id="player-text"></p>
+      </div>
+      <button type="button" class="outline" id="player-close"></button>
+    </div>
+  </dialog>
+
+  <noscript>This site needs JavaScript to show the videos.</noscript>
+</body>
+</html>

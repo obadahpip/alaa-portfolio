@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "site": {
+    "name": {
+      "en": "Alaa Almufatesh",
+      "ar": "علاء المفتش"
+    },
+    "role": {
+      "en": "Videographer and video editor in Jordan",
+      "ar": "مصوّر ومونتير فيديو في الأردن"
+    },
+    "defaultLanguage": "en"
+  },
+  "work": {
+    "heading": {
+      "en": "Work",
+      "ar": "الأعمال"
+    }
+  },
+  "about": {
+    "heading": {
+      "en": "About Alaa",
+      "ar": "عن علاء"
+    },
+    "body": {
+      "en": "Alaa films and edits commercials, venue tours, weddings and short vertical videos for businesses and people in Jordan.",
+      "ar": "يصوّر علاء ويمنتج الإعلانات وجولات الأماكن وحفلات الزفاف والفيديوهات العمودية القصيرة للشركات والأفراد في الأردن."
+    }
+  },
+  "services": {
+    "heading": {
+      "en": "Services",
+      "ar": "الخدمات"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Commercials",
+          "ar": "إعلانات تجارية"
+        },
+        "text": {
+          "en": "Scripted product and brand films, shot on location or in a kitchen or studio set.",
+          "ar": "أفلام للمنتجات والعلامات التجارية بسيناريو، تُصوَّر في الموقع أو في مطبخ أو استوديو."
+        }
+      },
+      {
+        "title": {
+          "en": "Venue tours",
+          "ar": "جولات الأماكن"
+        },
+        "text": {
+          "en": "Farms, halls and villas filmed by day, by night and from the air.",
+          "ar": "تصوير المزارع والقاعات والفلل نهاراً وليلاً ومن الجو."
+        }
+      },
+      {
+        "title": {
+          "en": "Weddings and events",
+          "ar": "أعراس ومناسبات"
+        },
+        "text": {
+          "en": "The entrance, the guests and the moments in between.",
+          "ar": "الزفّة والضيوف واللحظات التي بينهما."
+        }
+      },
+      {
+        "title": {
+          "en": "Vertical videos",
+          "ar": "فيديوهات عمودية"
+        },
+        "text": {
+          "en": "Short videos for phones, edited with titles and on-screen text.",
+          "ar": "فيديوهات قصيرة للهاتف مع عناوين ونصوص على الشاشة."
+        }
+      }
+    ]
+  },
+  "contact": {
+    "heading": {
+      "en": "Book a shoot",
+      "ar": "احجز تصويرك"
+    },
+    "text": {
+      "en": "Tell Alaa what you want filmed, where and when.",
+      "ar": "أخبر علاء بما تريد تصويره وأين ومتى."
+    },
+    "whatsapp": "",
+    "phone": "",
+    "email": "",
+    "instagram": "",
+    "tiktok": "",
+    "youtube": "",
+    "facebook": ""
+  },
+  "categories": [
+    {
+      "id": "venues",
+      "name": {
+        "en": "Venues",
+        "ar": "أماكن"
+      }
+    },
+    {
+      "id": "commercials",
+      "name": {
+        "en": "Commercials",
+        "ar": "إعلانات"
+      }
+    },
+    {
+      "id": "clinics",
+      "name": {
+        "en": "Clinics",
+        "ar": "عيادات"
+      }
+    },
+    {
+      "id": "weddings",
+      "name": {
+        "en": "Weddings",
+        "ar": "أعراس"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "venue-tour",
+      "type": "file",
+      "src": "media/venue-tour.mp4",
+      "cover": "media/venue-tour-cover.jpg",
+      "strip": "media/venue-tour-strip.jpg",
+      "width": 848,
+      "height": 478,
+      "duration": 50.28,
+      "category": "venues",
+      "title": {
+        "en": "Garden and pool venue",
+        "ar": "مزرعة بحديقة ومسبح"
+      },
+      "description": {
+        "en": "An event garden from afternoon light to night, with the set tables, the pool and a view from the air.",
+        "ar": "جولة في مزرعة للمناسبات من ضوء العصر حتى الليل، مع الطاولات المجهّزة والمسبح ولقطة من الجو."
+      },
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "id": "basmati-rice",
+      "type": "file",
+      "src": "media/basmati-rice.mp4",
+      "cover": "media/basmati-rice-cover.jpg",
+      "strip": "media/basmati-rice-strip.jpg",
+      "width": 478,
+      "height": 850,
+      "duration": 88.04,
+      "category": "commercials",
+      "title": {
+        "en": "Bint Al Ezz basmati rice",
+        "ar": "أرز بنت العز البسمتي"
+      },
+      "description": {
+        "en": "A commercial that follows a phone call from the kitchen to the supermarket to the family table.",
+        "ar": "إعلان يتابع مكالمة هاتفية من المطبخ إلى السوبرماركت إلى مائدة العائلة."
+      },
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "id": "clinic",
+      "type": "file",
+      "src": "media/clinic.mp4",
+      "cover": "media/clinic-cover.jpg",
+      "strip": "media/clinic-strip.jpg",
+      "width": 720,
+      "height": 1280,
+      "duration": 58.29,
+      "category": "clinics",
+      "title": {
+        "en": "Dr. Nadin Tamimi",
+        "ar": "د. ندين التميمي"
+      },
+      "description": {
+        "en": "A vertical video for a facial aesthetics clinic, with on-screen text and treatment footage.",
+        "ar": "فيديو عمودي لعيادة طب تجميلي مع نصوص على الشاشة ولقطات من العلاج."
+      },
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "id": "wedding",
+      "type": "file",
+      "src": "media/wedding.mp4",
+      "cover": "media/wedding-cover.jpg",
+      "strip": "media/wedding-strip.jpg",
+      "width": 848,
+      "height": 478,
+      "duration": 51.24,
+      "category": "weddings",
+      "title": {
+        "en": "Wedding entrance",
+        "ar": "زفّة العروسين"
+      },
+      "description": {
+        "en": "The couple comes down the stairs to a crowd of clapping guests.",
+        "ar": "العروسان ينزلان الدرج وسط تصفيق الضيوف."
+      },
+      "featured": true,
+      "hidden": false
+    }
+  ]
+}

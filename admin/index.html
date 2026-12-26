@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' blob: data:; media-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Site admin</title>
+  <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/fonts.css">
+  <link rel="stylesheet" href="admin.css">
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <main id="sign-in" hidden>
+    <form id="sign-in-form">
+      <h1>Site admin</h1>
+      <label>Repository
+        <input name="repository" required placeholder="owner/name" pattern="[\w.\-]+/[\w.\-]+" title="Write it as owner/name" autocomplete="off" spellcheck="false">
+      </label>
+      <label>Access key
+        <input name="token" type="password" required autocomplete="current-password">
+      </label>
+      <label class="check"><input name="remember" type="checkbox"> Stay signed in on this device</label>
+      <p class="error" id="sign-in-error" role="alert"></p>
+      <button class="primary">Sign in</button>
+      <details>
+        <summary>How to get an access key</summary>
+        <ol>
+          <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub's new token page</a> with the account that owns the repository.</li>
+          <li>Under Repository access, choose "Only select repositories" and pick this site's repository.</li>
+          <li>Under Permissions, add "Contents" and set it to "Read and write".</li>
+          <li>Generate the token, copy it, and paste it here. Keep it private: whoever has it can change the site.</li>
+        </ol>
+      </details>
+    </form>
+  </main>
+
+  <div id="app" hidden>
+    <header>
+      <nav id="tabs" aria-label="Sections">
+        <button type="button" data-tab="videos">Videos</button>
+        <button type="button" data-tab="text">Text</button>
+        <button type="button" data-tab="contact">Contact</button>
+      </nav>
+      <div class="actions">
+        <span id="state" role="status"></span>
+        <button type="button" id="discard">Discard changes</button>
+        <button type="button" id="preview">Preview</button>
+        <button type="button" class="primary" id="publish">Publish</button>
+        <button type="button" id="sign-out">Sign out</button>
+      </div>
+    </header>
+    <div id="notice" role="alert" hidden></div>
+    <main id="panel"></main>
+  </div>
+
+  <dialog id="preview-dialog" aria-label="Preview">
+    <div class="preview-bar">
+      <strong>Preview, not published yet</strong>
+      <div>
+        <button type="button" data-width="">Computer</button>
+        <button type="button" data-width="390px">Phone</button>
+        <button type="button" id="preview-close">Close</button>
+      </div>
+    </div>
+    <iframe id="preview-frame" title="Site preview"></iframe>
+  </dialog>
+</body>
+</html>
